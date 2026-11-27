@@ -504,6 +504,7 @@ request results from their `Probe`.
 
 .. automodule:: GeoHealthCheck.plugins.check.checks
    :members:
+   :no-index:
    :show-inheritance:
 
 Plugins - Resource Auth
@@ -514,6 +515,7 @@ any (UI) configuration, encoding and execution of specific HTTP authentication m
 
 .. automodule:: GeoHealthCheck.plugins.resourceauth.resourceauths
    :members:
+   :no-index:
    :show-inheritance:
 
 Plugins - Geocoder

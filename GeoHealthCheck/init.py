@@ -30,6 +30,7 @@
 import os
 import sys
 import logging
+import datetime
 from flask import Flask, g, request 
 from flask_sqlalchemy import SQLAlchemy
 from flask_babel import Babel
@@ -81,6 +82,7 @@ class App:
         app.config.from_pyfile('../instance/config_site.py',
                                silent=sphinx_build == '1')
         app.config.from_envvar('GHC_SETTINGS', silent=True)
+        app.config['SEND_FILE_MAX_AGE_DEFAULT'] = datetime.timedelta(seconds=43200)
 
         # Global Logging config
         logging.basicConfig(level=int(app.config['GHC_LOG_LEVEL']),

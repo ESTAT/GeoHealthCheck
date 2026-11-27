@@ -6,8 +6,10 @@ LOGGER = logging.getLogger(__name__)
 class Factory:
     """
     Object, Function class Factory (Pattern).
+
     Based on: http://stackoverflow.com/questions/2226330/
         instantiate-a-python-class-from-a-name
+        
     Also contains introspection util functions.
     """
 

@@ -925,8 +925,6 @@ def db_commit():
 if __name__ == '__main__':
     import sys
 
-    APP = App.get_app()
-
     with APP.app_context():
         if len(sys.argv) > 1:
             if sys.argv[1] == 'create':

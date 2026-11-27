@@ -388,18 +388,22 @@ mainly extend `Probe` and `Check`.
 
 .. automodule:: GeoHealthCheck.plugin
    :members:
+   :no-index:
    :show-inheritance:
 
 .. automodule:: GeoHealthCheck.probe
    :members:
+   :no-index:
    :show-inheritance:
 
 .. automodule:: GeoHealthCheck.check
    :members:
+   :no-index:
    :show-inheritance:
 
 .. automodule:: GeoHealthCheck.resourceauth
    :members:
+   :no-index:
    :show-inheritance:
 
 
@@ -410,6 +414,7 @@ running a `Probe`. A `ResourceResult` contains `ProbeResults`, the latter contai
 
 .. automodule:: GeoHealthCheck.result
    :members:
+   :no-index:
    :show-inheritance:
 
 
@@ -423,58 +428,72 @@ to override any of the `Probe` baseclass methods.
 
 .. automodule:: GeoHealthCheck.plugins.probe.http
    :members:
+   :no-index:
    :show-inheritance:
 
 .. automodule:: GeoHealthCheck.plugins.probe.owsgetcaps
    :members:
+   :no-index:
    :show-inheritance:
 
 .. automodule:: GeoHealthCheck.plugins.probe.wms
    :members:
+   :no-index:
    :show-inheritance:
 
 .. automodule:: GeoHealthCheck.plugins.probe.wmsdrilldown
    :members:
+   :no-index:
    :show-inheritance:
 
 .. automodule:: GeoHealthCheck.plugins.probe.tms
    :members:
+   :no-index:
    :show-inheritance:
 
 .. automodule:: GeoHealthCheck.plugins.probe.wmts
    :members:
+   :no-index:
    :show-inheritance:
 
 .. automodule:: GeoHealthCheck.plugins.probe.sta
    :members:
+   :no-index:
    :show-inheritance:
 
 .. automodule:: GeoHealthCheck.plugins.probe.wfs
    :members:
+   :no-index:
    :show-inheritance:
 
 .. automodule:: GeoHealthCheck.plugins.probe.wcs
    :members:
+   :no-index:
    :show-inheritance:
 
 .. automodule:: GeoHealthCheck.plugins.probe.ogcfeat
    :members:
+   :no-index:
    :show-inheritance:
 
 .. automodule:: GeoHealthCheck.plugins.probe.mapbox
    :members:
+   :no-index:
    :show-inheritance:
 
 .. automodule:: GeoHealthCheck.plugins.probe.ogc3dtiles
    :members:
+   :no-index:
    :show-inheritance:
 
 .. automodule:: GeoHealthCheck.plugins.probe.esrifs
    :members:
+   :no-index:
    :show-inheritance:
 
 .. automodule:: GeoHealthCheck.plugins.probe.ghcreport
    :members:
+   :no-index:
    :show-inheritance:
 
 Plugins - Checks

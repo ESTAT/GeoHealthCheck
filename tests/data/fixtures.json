@@ -1,0 +1,443 @@
+{
+  "users": {
+    "admin": {
+      "username": "admin",
+      "password": "admin",
+      "email": "foo@example.com",
+      "role": "admin"
+    }
+  },
+  "tags": {
+    "ows": "ows",
+    "tiling": "tiling",
+    "pdok": "pdok",
+    "ogc": "ogc",
+    "esri": "esri"
+  },
+  "resources": {
+    "PDOK BAG WMS": {
+      "owner": "admin",
+      "resource_type": "OGC:WMS",
+      "active": true,
+      "title": "PDOK BAG Web Map Service",
+      "url": "https://service.pdok.nl/lv/bag/wms/v2_0",
+      "tags": [
+        "ows",
+        "pdok"
+      ]
+    },
+    "RCE WFS": {
+      "owner": "admin",
+      "resource_type": "OGC:WFS",
+      "active": true,
+      "title": "RCE - Rijksdienst Cultureel Erfgoed WFS",
+      "url": "https://services.rce.geovoorziening.nl/landschapsatlas/wfs",
+      "tags": [
+        "ows"
+      ]
+    },
+    "PDOK BAG WFS": {
+      "owner": "admin",
+      "resource_type": "OGC:WFS",
+      "active": true,
+      "title": "PDOK BAG Web Feature Service",
+      "url": "https://service.pdok.nl/lv/bag/wfs/v2_0",
+      "tags": [
+        "ows",
+        "pdok"
+      ]
+    },
+    "PDOK CSW": {
+      "owner": "admin",
+      "resource_type": "OGC:CSW",
+      "active": true,
+      "title": "PDOK Catalogue Service",
+      "url": "https://nationaalgeoregister.nl/geonetwork/srv/dut/csw",
+      "tags": [
+        "ows"
+      ]
+    },
+    "PDOK BRK WMTS": {
+      "owner": "admin",
+      "resource_type": "OGC:WMTS",
+      "active": true,
+      "title": "Dutch Kadaster PDOK BRK WMTS",
+      "url": "https://service.pdok.nl/kadaster/kadastralekaart/wmts/v5_0",
+      "tags": [
+        "ows",
+        "tiling"
+      ]
+    },
+    "WOUDC LINK": {
+      "owner": "admin",
+      "resource_type": "WWW:LINK",
+      "active": true,
+      "title": "WOUDC Landing Page",
+      "url": "https://api.woudc.org/",
+      "tags": []
+    },
+    "OPENGEOGROEP TMS": {
+      "owner": "admin",
+      "resource_type": "OSGeo:TMS",
+      "active": true,
+      "title": "OpenBasisKaart Tile Map Service",
+      "url": "https://www.openbasiskaart.nl/mapcache/tms/1.0.0/",
+      "tags": [
+        "tiling"
+      ]
+    },
+    "LDPROXY FEATURES": {
+      "owner": "admin",
+      "resource_type": "OGCFeat",
+      "active": true,
+      "title": "LDproxy Daraa",
+      "url": "https://demo.ldproxy.net/daraa",
+      "tags": [
+        "ogc"
+      ]
+    },
+    "ESRI FEATURESERVER": {
+      "owner": "admin",
+      "resource_type": "ESRI:FS",
+      "active": true,
+      "title": "ESRI ArcGIS FeatureServer (FS)",
+      "url": "https://sampleserver6.arcgisonline.com/arcgis/rest/services/Wildfire/FeatureServer",
+      "tags": [
+        "esri"
+      ]
+    }
+  },
+  "probe_vars": {
+    "PDOK BAG WMS - GetCaps": {
+      "resource": "PDOK BAG WMS",
+      "probe_class": "GeoHealthCheck.plugins.probe.owsgetcaps.WmsGetCaps",
+      "parameters": {
+        "service": "WMS",
+        "version": "1.0.0"
+      }
+    },
+    "PDOK BAG WMS - GetMap Single": {
+      "resource": "PDOK BAG WMS",
+      "probe_class": "GeoHealthCheck.plugins.probe.wms.WmsGetMapV1",
+      "parameters": {
+        "layers": ["ligplaats"],
+        "styles": "",
+        "format": "image/png",
+        "height": "256",
+        "srs": "EPSG:28992",
+        "bbox": ["180635", "455870", "180961", "456050"],
+        "exceptions": "application/vnd.ogc.se_xml", "width": "256"
+      }
+    },
+    "PDOK BAG WMS - GetMap All": {
+      "resource": "PDOK BAG WMS",
+      "probe_class": "GeoHealthCheck.plugins.probe.wms.WmsGetMapV1All",
+      "parameters": {
+        "layers": ["*"],
+        "styles": "",
+        "format": "image/png",
+        "width": "256",
+        "height": "256",
+        "srs": "EPSG:28992",
+        "bbox": ["180635", "455870", "180961", "456050"],
+        "exceptions": "application/vnd.ogc.se_xml"
+      }
+    },
+    "PDOK BAG WMS - Drilldown": {
+      "resource": "PDOK BAG WMS",
+      "probe_class": "GeoHealthCheck.plugins.probe.wmsdrilldown.WmsDrilldown",
+      "parameters": {
+        "drilldown_level": "minor"
+      }
+    },
+    "RCE WFS - GetCaps": {
+      "resource": "RCE WFS",
+      "probe_class": "GeoHealthCheck.plugins.probe.owsgetcaps.WfsGetCaps",
+      "parameters": {
+        "service": "WFS",
+        "version": "1.1.0"
+      }
+    },
+    "PDOK BAG WFS - GetFeature": {
+      "resource": "PDOK BAG WFS",
+      "probe_class": "GeoHealthCheck.plugins.probe.wfs.WfsGetFeatureBbox",
+      "parameters": {
+        "type_name": "bag:verblijfsobject",
+        "type_ns_prefix": "bag",
+        "type_ns_uri": "http://bag.geonovum.nl",
+        "srs": "EPSG:28992",
+        "max_count": "1",
+        "bbox": ["180635", "455870", "180961", "456050"]
+      }
+    },
+    "PDOK BAG WFS - GetFeature - default max_count": {
+      "resource": "PDOK BAG WFS",
+      "probe_class": "GeoHealthCheck.plugins.probe.wfs.WfsGetFeatureBbox",
+      "parameters": {
+        "type_name": "bag:verblijfsobject",
+        "type_ns_prefix": "bag",
+        "type_ns_uri": "http://bag.geonovum.nl",
+        "srs": "EPSG:28992",
+        "bbox": ["180635", "455870", "180961", "456050"]
+      }
+    },
+    "PDOK BAG WFS - GetFeature All": {
+      "resource": "PDOK BAG WFS",
+      "probe_class": "GeoHealthCheck.plugins.probe.wfs.WfsGetFeatureBboxAll",
+      "parameters": {
+        "type_name": "all 5 featuretypes",
+        "type_ns_prefix": "bag",
+        "type_ns_uri": "http://bag.geonovum.nl",
+        "srs": "EPSG:28992",
+        "max_count": "1",
+        "bbox": ["180635", "455870", "180961", "456050"]
+      }
+    },
+    "PDOK BAG WFS - GetFeature All - default max_count": {
+      "resource": "PDOK BAG WFS",
+      "probe_class": "GeoHealthCheck.plugins.probe.wfs.WfsGetFeatureBboxAll",
+      "parameters": {
+        "type_name": "all 5 featuretypes",
+        "type_ns_prefix": "bag",
+        "type_ns_uri": "http://bag.geonovum.nl",
+        "srs": "EPSG:28992",
+        "bbox": ["180635", "455870", "180961", "456050"]
+      }
+    },
+    "PDOK CSW - GetCaps": {
+      "resource": "PDOK CSW",
+      "probe_class": "GeoHealthCheck.plugins.probe.owsgetcaps.CswGetCaps",
+      "parameters": {
+        "service": "CSW",
+        "version": "2.0.2"
+      }
+    },
+    "PDOK BRK WMTS - GetCaps": {
+      "resource": "PDOK BRK WMTS",
+      "probe_class": "GeoHealthCheck.plugins.probe.owsgetcaps.WmtsGetCaps",
+      "parameters": {
+        "service": "WMTS",
+        "version": "1.0.0"
+      }
+    },
+    "PDOK BRK WMTS - GetTileREST": {
+      "resource": "PDOK BRK WMTS",
+      "probe_class": "GeoHealthCheck.plugins.probe.wmts.WmtsGetTile",
+      "parameters": {
+        "layers": ["Kadastralekaart"],
+        "tilematrixset": "sample",
+        "tilematrix": "all",
+        "latitude_4326": "52",
+        "longitude_4326": "5",
+        "format": "sample",
+        "exceptions": "application/vnd.ogc.se_xml",
+        "style": "default",
+        "kvprest": "REST"
+      }
+    },
+    "PDOK BRK WMTS - GetTileKVP": {
+      "resource": "PDOK BRK WMTS",
+      "probe_class": "GeoHealthCheck.plugins.probe.wmts.WmtsGetTile",
+      "parameters": {
+        "layers": ["Kadastralekaart"],
+        "tilematrixset": "sample",
+        "tilematrix": "all",
+        "latitude_4326": "52",
+        "longitude_4326": "5",
+        "format": "sample",
+        "exceptions": "application/vnd.ogc.se_xml",
+        "style": "default",
+        "kvprest": "KVP"
+      }
+    },
+    "PDOK BRK WMTS - GetTileAllKVP": {
+      "resource": "PDOK BRK WMTS",
+      "probe_class": "GeoHealthCheck.plugins.probe.wmts.WmtsGetTileAll",
+      "parameters": {
+        "layers": ["All layers"],
+        "tilematrixset": "sample",
+        "tilematrix": "sample",
+        "latitude_4326": "52",
+        "longitude_4326": "5",
+        "format": "sample",
+        "exceptions": "application/vnd.ogc.se_xml",
+        "style": "default",
+        "kvprest": "KVP"
+      }
+    },
+    "WOUDC LINK - PING": {
+      "resource": "WOUDC LINK",
+      "probe_class": "GeoHealthCheck.plugins.probe.http.HttpGet",
+      "parameters": {}
+    },
+    "OPENGEOGROEP TMS - PING": {
+      "resource": "OPENGEOGROEP TMS",
+      "probe_class": "GeoHealthCheck.plugins.probe.http.HttpGet",
+      "parameters": {}
+    },
+    "OPENGEOGROEP TMS - Caps": {
+      "resource": "OPENGEOGROEP TMS",
+      "probe_class": "GeoHealthCheck.plugins.probe.tms.TmsCaps",
+      "parameters": {}
+    },
+    "OPENGEOGROEP TMS - TopTile": {
+      "resource": "OPENGEOGROEP TMS",
+      "probe_class": "GeoHealthCheck.plugins.probe.tms.TmsGetTile",
+      "parameters": {
+        "layer": "osm@rd",
+        "zoom": "0",
+        "x": "0",
+        "y": "0",
+        "extension" : "png"
+      }
+    },
+    "LDPROXY - Drilldown": {
+      "resource": "LDPROXY FEATURES",
+      "probe_class": "GeoHealthCheck.plugins.probe.ogcfeat.OGCFeatDrilldown",
+      "parameters": {
+        "drilldown_level": "full"
+      }
+    },
+    "ESRIFS - Drilldown": {
+      "resource": "ESRI FEATURESERVER",
+      "probe_class": "GeoHealthCheck.plugins.probe.esrifs.ESRIFSDrilldown",
+      "parameters": {
+        "drilldown_level": "full"
+      }
+    }
+   },
+  "check_vars": {
+    "PDOK BAG WMS - GetCaps - XML Parse": {
+      "probe_vars": "PDOK BAG WMS - GetCaps",
+      "check_class": "GeoHealthCheck.plugins.check.checks.XmlParse",
+      "parameters": {}
+    },
+    "PDOK BAG WMS - GetMap Single - Has Image": {
+      "probe_vars": "PDOK BAG WMS - GetMap Single",
+      "check_class": "GeoHealthCheck.plugins.check.checks.HttpHasImageContentType",
+      "parameters": {}
+    },
+    "PDOK BAG WMS - GetMap All - Has Image": {
+      "probe_vars": "PDOK BAG WMS - GetMap All",
+      "check_class": "GeoHealthCheck.plugins.check.checks.HttpHasImageContentType",
+      "parameters": {}
+    },
+    "RCE WFS - GetCaps - XML Parse": {
+      "probe_vars": "RCE WFS - GetCaps",
+      "check_class": "GeoHealthCheck.plugins.check.checks.XmlParse",
+      "parameters": {}
+    },
+    "PDOK BAG WFS - GetFeature - XML Parse": {
+      "probe_vars": "PDOK BAG WFS - GetFeature",
+      "check_class": "GeoHealthCheck.plugins.check.checks.XmlParse",
+      "parameters": {}
+    },
+    "PDOK BAG WFS - GetFeature - No Exception": {
+      "probe_vars": "PDOK BAG WFS - GetFeature",
+      "check_class": "GeoHealthCheck.plugins.check.checks.NotContainsOwsException",
+      "parameters": {
+        "strings": ["ExceptionReport>", "ServiceException>"]
+      }
+    },
+    "PDOK BAG WFS - GetFeature - FeatureCollection": {
+      "probe_vars": "PDOK BAG WFS - GetFeature",
+      "check_class": "GeoHealthCheck.plugins.check.checks.ContainsStrings",
+      "parameters": {
+        "strings": ["FeatureCollection"]
+      }
+    },
+    "PDOK BAG WFS - GetFeature All - XML Parse": {
+      "probe_vars": "PDOK BAG WFS - GetFeature All",
+      "check_class": "GeoHealthCheck.plugins.check.checks.XmlParse",
+      "parameters": {}
+    },
+    "PDOK BAG WFS - GetFeature All - No Exception": {
+      "probe_vars": "PDOK BAG WFS - GetFeature All",
+      "check_class": "GeoHealthCheck.plugins.check.checks.NotContainsOwsException",
+      "parameters": {
+        "strings": ["ExceptionReport>", "ServiceException>"]
+      }
+    },
+    "PDOK BAG WFS - GetFeature All - FeatureCollection": {
+      "probe_vars": "PDOK BAG WFS - GetFeature All",
+      "check_class": "GeoHealthCheck.plugins.check.checks.ContainsStrings",
+      "parameters": {
+        "strings": ["FeatureCollection"]
+      }
+    },
+    "PDOK CSW - GetCaps - XML Parse": {
+      "probe_vars": "PDOK CSW - GetCaps",
+      "check_class": "GeoHealthCheck.plugins.check.checks.XmlParse",
+      "parameters": {}
+    },
+    "PDOK BRK WMTS - GetCaps - XML Parse": {
+      "probe_vars": "PDOK BRK WMTS - GetCaps",
+      "check_class": "GeoHealthCheck.plugins.check.checks.XmlParse",
+      "parameters": {}
+    },
+    "WOUDC LINK - HTTP - NoError": {
+      "probe_vars": "WOUDC LINK - PING",
+      "check_class": "GeoHealthCheck.plugins.check.checks.HttpStatusNoError",
+      "parameters": {}
+    },
+    "WOUDC LINK - HTTP - ContainsStrings": {
+      "probe_vars": "WOUDC LINK - PING",
+      "check_class": "GeoHealthCheck.plugins.check.checks.ContainsStrings",
+      "parameters": {
+        "strings": ["Ozone"]
+      }
+    },
+    "OPENGEOGROEP TMS - HTTP - NoError": {
+      "probe_vars": "OPENGEOGROEP TMS - PING",
+      "check_class": "GeoHealthCheck.plugins.check.checks.HttpStatusNoError",
+      "parameters": {}
+    },
+    "OPENGEOGROEP TMS - Caps - XML Parse": {
+      "probe_vars": "OPENGEOGROEP TMS - Caps",
+      "check_class": "GeoHealthCheck.plugins.check.checks.XmlParse",
+      "parameters": {}
+    },
+    "OPENGEOGROEP TMS - Caps - TileMap": {
+      "probe_vars": "OPENGEOGROEP TMS - Caps",
+      "check_class": "GeoHealthCheck.plugins.check.checks.ContainsStrings",
+      "parameters": {
+        "strings": ["<TileMap"]
+      }
+    },
+    "OPENGEOGROEP TMS - TopTile - Content Type": {
+      "probe_vars": "OPENGEOGROEP TMS - TopTile",
+      "check_class": "GeoHealthCheck.plugins.check.checks.HttpHasImageContentType",
+      "parameters": {}
+    },
+    "PDOK BRK WMTS - GetTileREST - No Exception": {
+      "probe_vars": "PDOK BRK WMTS - GetTileREST",
+      "check_class": "GeoHealthCheck.plugins.check.checks.NotContainsOwsException",
+      "parameters": {"strings": ["ExceptionReport>", "ServiceException>"]}
+    },
+    "PDOK BRK WMTS - GetTileREST - Content Type": {
+      "probe_vars": "PDOK BRK WMTS - GetTileREST",
+      "check_class": "GeoHealthCheck.plugins.check.checks.HttpHasImageContentType",
+      "parameters": {}
+    },
+    "PDOK BRK WMTS - GetTileKVP - No Exception": {
+      "probe_vars": "PDOK BRK WMTS - GetTileKVP",
+      "check_class": "GeoHealthCheck.plugins.check.checks.NotContainsOwsException",
+      "parameters": {"strings": ["ExceptionReport>", "ServiceException>"]}
+    },
+    "PDOK BRK WMTS - GetTileKVP - Content Type": {
+      "probe_vars": "PDOK BRK WMTS - GetTileKVP",
+      "check_class": "GeoHealthCheck.plugins.check.checks.HttpHasImageContentType",
+      "parameters": {}
+    },
+    "PDOK BRK WMTS - GetTileAllKVP - No Exception": {
+      "probe_vars": "PDOK BRK WMTS - GetTileAllKVP",
+      "check_class": "GeoHealthCheck.plugins.check.checks.NotContainsOwsException",
+      "parameters": {"strings": ["ExceptionReport>", "ServiceException>"]}
+    },
+    "PDOK BRK WMTS - GetTileAllKVP - Content Type": {
+      "probe_vars": "PDOK BRK WMTS - GetTileAllKVP",
+      "check_class": "GeoHealthCheck.plugins.check.checks.HttpHasImageContentType",
+      "parameters": {}
+    }
+  }
+}

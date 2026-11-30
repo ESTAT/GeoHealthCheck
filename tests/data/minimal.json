@@ -1,0 +1,45 @@
+{
+  "users": {
+    "admin": {
+      "username": "admin",
+      "password": "admin",
+      "email": "foo@example.com",
+      "role": "admin"
+    }
+  },
+  "tags": {
+  },
+  "resources": {
+    "PDOK BAG WMS": {
+      "owner": "admin",
+      "resource_type": "OGC:WMS",
+      "active": true,
+      "title": "PDOK BAG Web Map Service",
+      "url": "https://service.pdok.nl/lv/bag/wms/v2_0",
+      "tags": []
+    }
+  },
+  "probe_vars": {
+    "PDOK BAG WMS - GetCaps": {
+      "resource": "PDOK BAG WMS",
+      "probe_class": "GeoHealthCheck.plugins.probe.owsgetcaps.WmsGetCaps",
+      "parameters": {
+        "service": "WMS",
+        "version": "1.0.0"
+      }
+    },
+    "PDOK BAG WMS - GetMap Single": {
+      "resource": "PDOK BAG WMS",
+      "probe_class": "GeoHealthCheck.plugins.probe.wms.WmsGetMapV1",
+      "parameters": {
+      }
+    }
+  },
+  "check_vars": {
+    "PDOK BAG WMS - GetCaps - XML Parse": {
+      "probe_vars": "PDOK BAG WMS - GetCaps",
+      "check_class": "GeoHealthCheck.plugins.check.checks.XmlParse",
+      "parameters": {}
+    }
+  }
+}

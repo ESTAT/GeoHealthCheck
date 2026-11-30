@@ -110,6 +110,7 @@ footer {
     bottom: 0;
     width: 100%;
     background-color: black;
+    color: #9d9d9d;
 }
 
 .totals-chart {
@@ -134,4 +135,35 @@ footer {
 
 .input-small {
     width: 20%;
+}
+
+.col-md-2.sidebar {
+    width: 16.6667% !important;
+}
+
+input:read-only {
+    background-color: #eeeeee !important;
+}
+
+.probe-entry {
+    border: 1px solid #aaa;
+    background-color: #eee !important;
+}
+
+table tbody th {
+    width: 25%!important;
+}
+table tbody th + td {
+    width: 85%!important;
+}
+
+table input[type=text], table select {
+    width: 100%;
+}
+
+span.glyphicon.add {
+    color: #3a3;
+}
+span.glyphicon.remove {
+    color: #a33;
 }

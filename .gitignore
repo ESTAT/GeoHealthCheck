@@ -8,6 +8,7 @@ __pycache__/
 # Distribution / packaging
 .Python
 env/
+venv/
 bin/
 build/
 develop-eggs/
@@ -55,6 +56,18 @@ docs/_build/
 # Flask
 instance
 tmp/
+GeoHealthCheck/static/docs
 GeoHealthCheck/static/lib
+!GeoHealthCheck/static/lib/jqueryui
+!GeoHealthCheck/static/lib/jspark
 GeoHealthCheck.wsgi
 GeoHealthCheck.conf
+
+# Data
+data.db
+# test report
+report.md
+
+# pixi environments
+.pixi/*
+!.pixi/config.toml

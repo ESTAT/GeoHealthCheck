@@ -1,340 +1,664 @@
-# 
+#
 # Translators:
 msgid ""
 msgstr ""
-"Project-Id-Version: GeoHealthCheck\n"
+"Project-Id-Version:  GeoHealthCheck\n"
 "Report-Msgid-Bugs-To: https://github.com/geopython/GeoHealthCheck/issues\n"
-"POT-Creation-Date: 2015-10-18 19:37-0400\n"
+"POT-Creation-Date: 2019-07-19 16:20+0200\n"
 "PO-Revision-Date: 2015-10-21 00:15+0000\n"
 "Last-Translator: Tom Kralidis <tomkralidis@gmail.com>\n"
-"Language-Team: French <https://github.com/geopython/GeoHealthCheck>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 1.3\n"
 "Language: fr\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Language-Team: French <https://github.com/geopython/GeoHealthCheck>\n"
+"Plural-Forms: nplurals=2; plural=(n > 1)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.6.0\n"
 
-#: GeoHealthCheck/app.py:394
+#: GeoHealthCheck/app.py:490
 msgid "This site is not configured for self-registration"
-msgstr ""
+msgstr "Ce site n'est pas configuré pour l'auto-inscription"
 
-#: GeoHealthCheck/app.py:395
+#: GeoHealthCheck/app.py:491
 msgid "Please contact"
-msgstr ""
+msgstr "S'il-vous-plaît contactez"
 
-#: GeoHealthCheck/app.py:411
+#: GeoHealthCheck/app.py:503
+msgid "Invalid username or email"
+msgstr "Nom d'utilisateur ou courriel incorrect"
+
+#: GeoHealthCheck/app.py:516
 msgid "already registered"
-msgstr ""
+msgstr "déjà inscrit"
 
-#: GeoHealthCheck/app.py:431
+#: GeoHealthCheck/app.py:539
+msgid "No resources detected"
+msgstr "Pas de ressources détectées"
+
+#: GeoHealthCheck/app.py:553
 msgid "Service already registered"
-msgstr ""
+msgstr "Service déjà enregistré"
 
-#: GeoHealthCheck/app.py:454
-msgid "Service registered"
-msgstr ""
+#: GeoHealthCheck/app.py:625
+msgid "Services registered"
+msgstr "Services enregistrés"
 
-#: GeoHealthCheck/app.py:490 GeoHealthCheck/app.py:517
+#: GeoHealthCheck/app.py:747 GeoHealthCheck/app.py:776
+#: GeoHealthCheck/app.py:804
 msgid "Resource not found"
-msgstr ""
+msgstr "Ressource introuvable"
 
-#: GeoHealthCheck/app.py:497
+#: GeoHealthCheck/app.py:756
+msgid "INFO"
+msgstr "INFO"
+
+#: GeoHealthCheck/app.py:759 GeoHealthCheck/templates/edit_resource.html:440
 msgid "ERROR"
-msgstr ""
+msgstr "ERREUR"
 
-#: GeoHealthCheck/app.py:500
+#: GeoHealthCheck/app.py:762
 msgid "Resource tested successfully"
-msgstr ""
+msgstr "Ressources testées avec succès"
 
-#: GeoHealthCheck/app.py:512
+#: GeoHealthCheck/app.py:798
 msgid "You do not have access to delete this resource"
-msgstr ""
+msgstr "Vous ne pouvez pas supprimer cette ressource"
 
-#: GeoHealthCheck/app.py:529
+#: GeoHealthCheck/app.py:812
 msgid "Resource deleted"
-msgstr ""
+msgstr "Ressource supprimée"
 
-#: GeoHealthCheck/app.py:547
+#: GeoHealthCheck/app.py:896
 msgid "Invalid username and / or password"
-msgstr ""
+msgstr "Nom d'utilisateur et / ou mot de passe incorrect"
 
-#: GeoHealthCheck/app.py:560
+#: GeoHealthCheck/app.py:911
 msgid "Logged out"
+msgstr "Déconnecté"
+
+#: GeoHealthCheck/app.py:932
+msgid "Invalid email"
+msgstr "Courriel invalide"
+
+#: GeoHealthCheck/app.py:953
+msgid "reset password"
 msgstr ""
 
-#: GeoHealthCheck/healthcheck.py:52
+#: GeoHealthCheck/app.py:968
+msgid "Password reset link sent via email"
+msgstr ""
+
+#: GeoHealthCheck/app.py:990
+msgid "Invalid token"
+msgstr ""
+
+#: GeoHealthCheck/app.py:1000
+msgid "Password required"
+msgstr "Mot de passe requis"
+
+#: GeoHealthCheck/app.py:1007
+msgid "Update password OK"
+msgstr "Mise à jour de mot de passe OK"
+
+#: GeoHealthCheck/healthcheck.py:140
 msgid "Invalid resource type"
-msgstr ""
+msgstr "Type de ressource non valide"
 
-#: GeoHealthCheck/healthcheck.py:84 GeoHealthCheck/healthcheck.py:92
+#: GeoHealthCheck/healthcheck.py:216 GeoHealthCheck/healthcheck.py:246
 msgid "for"
-msgstr ""
+msgstr "pour"
 
-#: GeoHealthCheck/notifications.py:47
+#: GeoHealthCheck/notifications.py:239
+#: GeoHealthCheck/templates/status_report_email.txt:11
+#: GeoHealthCheck/templates/status_report_email.txt:14
 msgid "Failing"
-msgstr ""
+msgstr "Échec"
 
-#: GeoHealthCheck/notifications.py:49
+#: GeoHealthCheck/notifications.py:241
 msgid "Fixed"
-msgstr ""
+msgstr "Fixé"
 
-#: GeoHealthCheck/notifications.py:51
+#: GeoHealthCheck/notifications.py:243 GeoHealthCheck/notifications.py:251
 msgid "Still Failing"
-msgstr ""
+msgstr "Échec répété"
 
-#: GeoHealthCheck/notifications.py:53 GeoHealthCheck/notifications.py:55
+#: GeoHealthCheck/notifications.py:245 GeoHealthCheck/notifications.py:247
 msgid "Passing"
+msgstr "Passe"
+
+#: GeoHealthCheck/plugins/probe/ghcreport.py:115
+msgid "Status summary"
 msgstr ""
 
 #: GeoHealthCheck/templates/add.html:5
 msgid "Add Resource"
-msgstr ""
+msgstr "Ajoutez une ressource"
 
 #: GeoHealthCheck/templates/add.html:8
 msgid "Select Resource Type"
-msgstr ""
+msgstr "Sélectionnez le type de la ressource"
 
 #: GeoHealthCheck/templates/add.html:22
 msgid "Enter the URL without any query parameters"
-msgstr ""
+msgstr "Saisissez l'URL sans aucun paramètre de requête"
 
 #: GeoHealthCheck/templates/add.html:22
 msgid "good"
-msgstr ""
+msgstr "bien"
 
 #: GeoHealthCheck/templates/add.html:22
 msgid "bad"
-msgstr ""
+msgstr "mauvais"
 
-#: GeoHealthCheck/templates/add.html:25
+#: GeoHealthCheck/templates/add.html:28
 msgid "Submit"
-msgstr ""
+msgstr "Soumettre"
 
-#: GeoHealthCheck/templates/home.html:10
-msgid "Dashboard"
-msgstr ""
+#: GeoHealthCheck/templates/add.html:39
+msgid "Enter tags"
+msgstr "Saisissez les mots-clés"
 
-#: GeoHealthCheck/templates/home.html:12
-#: GeoHealthCheck/templates/resource.html:18
-msgid "Monitoring Period"
-msgstr ""
+#: GeoHealthCheck/templates/edit_resource.html:5
+#: GeoHealthCheck/templates/includes/probe_edit_form.html:125
+#: GeoHealthCheck/templates/resource.html:46
+msgid "Edit"
+msgstr "Modifier"
 
-#: GeoHealthCheck/templates/home.html:25
-#: GeoHealthCheck/templates/home.html:114
-msgid "Resources"
-msgstr ""
-
-#: GeoHealthCheck/templates/home.html:31
-msgid "View Details"
-msgstr ""
-
-#: GeoHealthCheck/templates/home.html:53
-msgid "Operational"
-msgstr ""
-
-#: GeoHealthCheck/templates/home.html:73
-msgid "Reliable"
-msgstr ""
-
-#: GeoHealthCheck/templates/home.html:94
-msgid "Broken"
-msgstr ""
-
-#: GeoHealthCheck/templates/home.html:117
-msgid "Search..."
-msgstr ""
-
-#: GeoHealthCheck/templates/home.html:119
-msgid "results"
-msgstr ""
-
-#: GeoHealthCheck/templates/home.html:125
-#: GeoHealthCheck/templates/resource.html:22
+#: GeoHealthCheck/templates/edit_resource.html:10
+#: GeoHealthCheck/templates/includes/resources_list.html:4
+#: GeoHealthCheck/templates/resource.html:54
 msgid "Type"
+msgstr "Type"
+
+#: GeoHealthCheck/templates/edit_resource.html:15
+#: GeoHealthCheck/templates/resource.html:58
+msgid "Active"
+msgstr "En activité"
+
+#: GeoHealthCheck/templates/edit_resource.html:23
+msgid "Authentication"
 msgstr ""
 
-#: GeoHealthCheck/templates/home.html:126
-#: GeoHealthCheck/templates/resource.html:31
+#: GeoHealthCheck/templates/edit_resource.html:26
+msgid "Select optional authentication method and applicable credentials"
+msgstr ""
+
+#: GeoHealthCheck/templates/edit_resource.html:67
+msgid "Notify emails"
+msgstr "Notifiez les emails"
+
+#: GeoHealthCheck/templates/edit_resource.html:69
+msgid "You can enter multiple emails separated with comma"
+msgstr "Vous pouvez saisir plusieurs courriels séparés par des virgules"
+
+#: GeoHealthCheck/templates/edit_resource.html:75
+msgid "Notify webhooks"
+msgstr "Notifiez les personnalisations"
+
+#: GeoHealthCheck/templates/edit_resource.html:88
+msgid "Enter url for webhook."
+msgstr "Saisissez une URL de personnalisation."
+
+#: GeoHealthCheck/templates/edit_resource.html:89
+msgid "Optionally, enter payload as list of key=value lines or JSON object."
+msgstr ""
+"Optionnellement, saisissez en complément une liste de lignes clé=valeur "
+"ou un objet JSON."
+
+#: GeoHealthCheck/templates/edit_resource.html:110
+#: GeoHealthCheck/templates/resource.html:62
+#: GeoHealthCheck/templates/status_report_email.txt:19
+msgid "Owner"
+msgstr "Propriétaire"
+
+#: GeoHealthCheck/templates/edit_resource.html:115
+#: GeoHealthCheck/templates/includes/resources_list.html:5
+#: GeoHealthCheck/templates/resource.html:67
 msgid "Name"
+msgstr "Nom"
+
+#: GeoHealthCheck/templates/edit_resource.html:136
+#: GeoHealthCheck/templates/resource.html:86
+msgid "Run Every"
 msgstr ""
 
-#: GeoHealthCheck/templates/home.html:127
-msgid "Last Check"
-msgstr ""
+#: GeoHealthCheck/templates/edit_resource.html:138
+#: GeoHealthCheck/templates/resource.html:88
+msgid "minutes"
+msgstr "minutes"
 
-#: GeoHealthCheck/templates/home.html:128
-#: GeoHealthCheck/templates/resource.html:81
+#: GeoHealthCheck/templates/edit_resource.html:164
+#: GeoHealthCheck/templates/includes/resources_list.html:6
+#: GeoHealthCheck/templates/status_report_email.txt:8
+#: GeoHealthCheck/templates/status_report_email.txt:27
 msgid "Status"
-msgstr ""
+msgstr "État"
 
-#: GeoHealthCheck/templates/home.html:129
-#: GeoHealthCheck/templates/resource.html:43
-msgid "Response Times (seconds)"
-msgstr ""
+#: GeoHealthCheck/templates/edit_resource.html:168
+#: GeoHealthCheck/templates/includes/resources_list.html:29
+#: GeoHealthCheck/templates/includes/resources_list.html:38
+#: GeoHealthCheck/templates/notification_email.txt:10
+#: GeoHealthCheck/templates/notification_email.txt:16
+#: GeoHealthCheck/templates/status_report_email.txt:20
+msgid "Details"
+msgstr "Détails"
 
-#: GeoHealthCheck/templates/home.html:130
-#: GeoHealthCheck/templates/resource.html:53
-msgid "Reliability"
-msgstr ""
+#: GeoHealthCheck/templates/edit_resource.html:178
+#: GeoHealthCheck/templates/edit_resource.html:418
+#: GeoHealthCheck/templates/edit_resource.html:436
+msgid "Save"
+msgstr "Enregistrer"
 
-#: GeoHealthCheck/templates/home.html:141
-#: GeoHealthCheck/templates/resource.html:166
-msgid "seconds"
-msgstr ""
+#: GeoHealthCheck/templates/edit_resource.html:179
+#: GeoHealthCheck/templates/edit_resource.html:449
+#: GeoHealthCheck/templates/edit_resource.html:457
+#: GeoHealthCheck/templates/edit_resource.html:464
+msgid "Test"
+msgstr "Tester"
 
-#: GeoHealthCheck/templates/layout.html:41
+#: GeoHealthCheck/templates/edit_resource.html:180
+msgid "Cancel"
+msgstr "Annuler"
+
+#: GeoHealthCheck/templates/edit_resource.html:181
+#: GeoHealthCheck/templates/includes/check_edit_form.html:12
+#: GeoHealthCheck/templates/includes/probe_edit_form.html:126
+#: GeoHealthCheck/templates/resource.html:47
+msgid "Delete"
+msgstr "Supprimer"
+
+#: GeoHealthCheck/templates/edit_resource.html:484
+#: GeoHealthCheck/templates/resource.html:191
+msgid "Delete resource"
+msgstr "Supprimer la ressource"
+
+#: GeoHealthCheck/templates/home.html:15
+msgid "Select a link on the left to view Resources."
+msgstr "Sélectionner un lien à gauche pour visualiser les ressources."
+
+#: GeoHealthCheck/templates/home.html:17
+msgid "Failing Resources"
+msgstr "Ressources en échec"
+
+#: GeoHealthCheck/templates/home.html:23
+#: GeoHealthCheck/templates/status_report_email.txt:22
+msgid "None"
+msgstr "Aucun"
+
+#: GeoHealthCheck/templates/includes/probe_edit_form.html:109
+#: GeoHealthCheck/templates/includes/probe_info.html:95
+#: GeoHealthCheck/templates/layout.html:40
 msgid "Add"
-msgstr ""
+msgstr "Ajouter"
 
-#: GeoHealthCheck/templates/layout.html:56
+#: GeoHealthCheck/templates/layout.html:55
 #: GeoHealthCheck/templates/login.html:5
 msgid "Login"
-msgstr ""
+msgstr "S'identifier"
 
 #: GeoHealthCheck/templates/layout.html:58
+msgid "Language"
+msgstr "Langue"
+
+#: GeoHealthCheck/templates/layout.html:65
 msgid "Help"
-msgstr ""
+msgstr "Aide"
 
-#: GeoHealthCheck/templates/layout.html:68
+#: GeoHealthCheck/templates/layout.html:75
 msgid "Resource Types"
-msgstr ""
+msgstr "Types de ressources"
 
-#: GeoHealthCheck/templates/layout.html:83
-msgid "Settings"
-msgstr ""
-
-#: GeoHealthCheck/templates/layout.html:85
-#: GeoHealthCheck/templates/resource.html:74
-msgid "History"
-msgstr ""
-
-#: GeoHealthCheck/templates/layout.html:85
-msgid "days"
-msgstr ""
+#: GeoHealthCheck/templates/layout.html:84
+#: GeoHealthCheck/templates/layout.html:102
+msgid "Show All"
+msgstr "Montrer tout"
 
 #: GeoHealthCheck/templates/layout.html:86
-msgid "Test Frequency"
+msgid "Show Mine"
 msgstr ""
 
-#: GeoHealthCheck/templates/layout.html:105
+#: GeoHealthCheck/templates/layout.html:93
+msgid "Tags"
+msgstr "Mots-clés"
+
+#: GeoHealthCheck/templates/layout.html:108
+msgid "Settings"
+msgstr "Paramètres"
+
+#: GeoHealthCheck/templates/layout.html:110
+#: GeoHealthCheck/templates/resource.html:149
+msgid "History"
+msgstr "Historique"
+
+#: GeoHealthCheck/templates/layout.html:110
+msgid "days"
+msgstr "jours"
+
+#: GeoHealthCheck/templates/layout.html:111
+msgid "Runner in Webapp"
+msgstr ""
+
+#: GeoHealthCheck/templates/layout.html:112
+msgid "Probe Timeout"
+msgstr ""
+
+#: GeoHealthCheck/templates/layout.html:113
+msgid "Minimal Run Freq"
+msgstr ""
+
+#: GeoHealthCheck/templates/layout.html:134
 #: GeoHealthCheck/templates/opensearch_description.xml:11
 msgid "Powered by"
-msgstr ""
+msgstr "Motorisé par"
 
 #: GeoHealthCheck/templates/login.html:7
-#: GeoHealthCheck/templates/register.html:7
+#: GeoHealthCheck/templates/register.html:8
+#: GeoHealthCheck/templates/reset_password_email.txt:9
 msgid "Username"
-msgstr ""
+msgstr "Nom d'utilisateur"
 
 #: GeoHealthCheck/templates/login.html:8
-#: GeoHealthCheck/templates/register.html:8
+#: GeoHealthCheck/templates/register.html:9
+#: GeoHealthCheck/templates/reset_password_form.html:7
 msgid "Password"
-msgstr ""
+msgstr "Mot de passe"
 
 #: GeoHealthCheck/templates/login.html:11
 msgid "Sign in"
-msgstr ""
+msgstr "S'identifier"
 
-#: GeoHealthCheck/templates/login.html:14
-#: GeoHealthCheck/templates/register.html:5
+#: GeoHealthCheck/templates/login.html:15
+#: GeoHealthCheck/templates/register.html:6
 msgid "Register"
-msgstr ""
+msgstr "S'inscrire"
 
-#: GeoHealthCheck/templates/notification_email.txt:1
-msgid "Subject"
+#: GeoHealthCheck/templates/login.html:19
+msgid "Forgot password?"
+msgstr "Mot de passe oublié ?"
+
+#: GeoHealthCheck/templates/login.html:23
+msgid "This app requires an authenticated user"
 msgstr ""
 
 #: GeoHealthCheck/templates/notification_email.txt:4
+#: GeoHealthCheck/templates/reset_password_email.txt:1
 msgid "Hi: this is an automated message from the"
-msgstr ""
+msgstr "Bonjour : il s'agit d'un message automatisé de"
 
 #: GeoHealthCheck/templates/notification_email.txt:4
+#: GeoHealthCheck/templates/reset_password_email.txt:1
+#: GeoHealthCheck/templates/status_report_email.txt:1
 msgid "service"
-msgstr ""
+msgstr "service"
 
 #: GeoHealthCheck/templates/notification_email.txt:6
 msgid "Resource"
-msgstr ""
+msgstr "Ressource"
 
 #: GeoHealthCheck/templates/notification_email.txt:7
 msgid "Resource type"
-msgstr ""
+msgstr "Type de ressource"
 
 #: GeoHealthCheck/templates/notification_email.txt:8
 msgid "Resource URL"
-msgstr ""
-
-#: GeoHealthCheck/templates/notification_email.txt:10
-#: GeoHealthCheck/templates/notification_email.txt:16
-msgid "Details"
-msgstr ""
+msgstr "URL de la ressource"
 
 #: GeoHealthCheck/templates/notification_email.txt:12
-#: GeoHealthCheck/templates/resource.html:79
+#: GeoHealthCheck/templates/resource.html:156
+#: GeoHealthCheck/templates/resource.html:235
 msgid "Date"
-msgstr ""
+msgstr "Date"
 
 #: GeoHealthCheck/templates/notification_email.txt:14
+#: GeoHealthCheck/templates/resource.html:129
+#: GeoHealthCheck/templates/resource.html:164
 msgid "Message"
-msgstr ""
+msgstr "Message"
 
-#: GeoHealthCheck/templates/register.html:9
+#: GeoHealthCheck/templates/register.html:10
+#: GeoHealthCheck/templates/reset_password_request.html:7
 msgid "Email"
-msgstr ""
+msgstr "Courriel"
 
-#: GeoHealthCheck/templates/register.html:12
+#: GeoHealthCheck/templates/register.html:13
 msgid "Signup"
+msgstr "Inscription"
+
+#: GeoHealthCheck/templates/reset_password_email.txt:3
+msgid "You have requested to reset your password"
 msgstr ""
 
-#: GeoHealthCheck/templates/resource.html:12
+#: GeoHealthCheck/templates/reset_password_email.txt:4
+msgid "Follow the link below to create a new password"
+msgstr "Suivre le lien ci-dessous pour créer un nouveau mot de passe"
+
+#: GeoHealthCheck/templates/reset_password_email.txt:5
+msgid "Ignore this email if this was not initiated by you"
+msgstr ""
+
+#: GeoHealthCheck/templates/reset_password_email.txt:11
+msgid "Greetings from"
+msgstr ""
+
+#: GeoHealthCheck/templates/reset_password_form.html:5
+msgid "Enter new password"
+msgstr "Entrez le nouveau mot de passe"
+
+#: GeoHealthCheck/templates/reset_password_form.html:10
+msgid "Create"
+msgstr "Créer"
+
+#: GeoHealthCheck/templates/reset_password_request.html:5
+msgid "Reset Password"
+msgstr ""
+
+#: GeoHealthCheck/templates/reset_password_request.html:10
+msgid "Reset password via email"
+msgstr ""
+
+#: GeoHealthCheck/templates/resource.html:44
 msgid "Test Now"
-msgstr ""
+msgstr "Testez maintenant"
 
-#: GeoHealthCheck/templates/resource.html:15
-msgid "Delete"
-msgstr ""
-
-#: GeoHealthCheck/templates/resource.html:26
-msgid "Owner"
-msgstr ""
-
-#: GeoHealthCheck/templates/resource.html:33
-msgid "Edit"
-msgstr ""
-
-#: GeoHealthCheck/templates/resource.html:46
-msgid "Min"
-msgstr ""
-
-#: GeoHealthCheck/templates/resource.html:47
-msgid "Average"
-msgstr ""
-
-#: GeoHealthCheck/templates/resource.html:48
-msgid "Max"
-msgstr ""
-
-#: GeoHealthCheck/templates/resource.html:80
-msgid "Response Time (seconds)"
-msgstr ""
+#: GeoHealthCheck/templates/resource.html:102
+msgid "Response Times (seconds)"
+msgstr "Temps de réponse (secondes)"
 
 #: GeoHealthCheck/templates/resource.html:105
-msgid "Delete resource"
+msgid "Min"
+msgstr "Min"
+
+#: GeoHealthCheck/templates/resource.html:106
+msgid "Average"
+msgstr "Moyenne"
+
+#: GeoHealthCheck/templates/resource.html:107
+msgid "Max"
+msgstr "Max"
+
+#: GeoHealthCheck/templates/includes/resources_list.html:7
+#: GeoHealthCheck/templates/resource.html:112
+#: GeoHealthCheck/templates/status_report_email.txt:12
+#: GeoHealthCheck/templates/status_report_email.txt:17
+msgid "Reliability"
+msgstr "Fiabilité"
+
+#: GeoHealthCheck/templates/resource.html:124
+msgid "Last Run Result"
 msgstr ""
 
-#: GeoHealthCheck/templates/resource.html:125
-msgid "Save"
+#: GeoHealthCheck/templates/resource.html:127
+msgid "Last Check"
+msgstr "Dernière vérification"
+
+#: GeoHealthCheck/templates/resource.html:128
+msgid "Success"
+msgstr "Succès"
+
+#: GeoHealthCheck/templates/resource.html:130
+msgid "Response Time"
+msgstr "Temps de réponse"
+
+#: GeoHealthCheck/templates/resource.html:133
+msgid "No runs yet"
 msgstr ""
 
-#: GeoHealthCheck/templates/resource.html:126
-msgid "Cancel"
+#: GeoHealthCheck/templates/resource.html:135
+msgid "Last Run Summary"
 msgstr ""
+
+#: GeoHealthCheck/templates/resource.html:152
+msgid "Period"
+msgstr "Période"
 
 #: GeoHealthCheck/templates/resource.html:160
-msgid "Response Time"
+#: GeoHealthCheck/templates/resource.html:235
+msgid "Duration"
+msgstr "Durée"
+
+#: GeoHealthCheck/templates/resource.html:161
+msgid "Total Probe execution duration"
 msgstr ""
 
-#: GeoHealthCheck/templates/layout.html:85
-msgid "Show All"
+#: GeoHealthCheck/templates/resource.html:165
+msgid "Hover mouse over plot to see Run Results here"
 msgstr ""
+
+#: GeoHealthCheck/templates/resource.html:168
+msgid "Full report"
+msgstr "Rapport complet"
+
+#: GeoHealthCheck/templates/resource.html:179
+msgid "Download"
+msgstr "Télécharger"
+
+#: GeoHealthCheck/templates/resources.html:15
+#: GeoHealthCheck/templates/status_report_email.txt:9
+#: GeoHealthCheck/templates/status_report_email.txt:14
+msgid "Resources"
+msgstr "Ressources"
+
+#: GeoHealthCheck/templates/resources.html:18
+msgid "Search..."
+msgstr "Recherche..."
+
+#: GeoHealthCheck/templates/resources.html:20
+msgid "results"
+msgstr "résultats"
+
+#: GeoHealthCheck/templates/status_report_email.txt:1
+msgid "Hi: this is a status report sent by the"
+msgstr ""
+
+#: GeoHealthCheck/templates/status_report_email.txt:2
+msgid "at"
+msgstr ""
+
+#: GeoHealthCheck/templates/status_report_email.txt:2
+msgid "for the GeoHealthCheck endpoint at"
+msgstr ""
+
+#: GeoHealthCheck/templates/includes/overall_status.html:3
+#: GeoHealthCheck/templates/status_report_email.txt:4
+msgid "Monitoring Period"
+msgstr "Période de suivi"
+
+#: GeoHealthCheck/templates/status_report_email.txt:5
+msgid "From"
+msgstr ""
+
+#: GeoHealthCheck/templates/status_report_email.txt:6
+msgid "To"
+msgstr ""
+
+#: GeoHealthCheck/templates/includes/overall_status.html:20
+#: GeoHealthCheck/templates/status_report_email.txt:10
+msgid "Operational"
+msgstr "Opérationnel"
+
+#: GeoHealthCheck/templates/status_report_email.txt:18
+msgid "URL"
+msgstr ""
+
+#: GeoHealthCheck/templates/status_report_email.txt:23
+msgid "Links"
+msgstr ""
+
+#: GeoHealthCheck/templates/status_report_email.txt:24
+msgid "Home"
+msgstr ""
+
+#: GeoHealthCheck/templates/status_report_email.txt:25
+#: GeoHealthCheck/templates/status_report_email.txt:26
+msgid "Summary"
+msgstr ""
+
+#: GeoHealthCheck/templates/includes/overall_status.html:1
+msgid "Dashboard"
+msgstr "Tableau de bord"
+
+#: GeoHealthCheck/templates/includes/overall_status.html:40
+msgid "Reliable"
+msgstr "Fiable"
+
+#: GeoHealthCheck/templates/includes/overall_status.html:61
+msgid "Broken"
+msgstr "Défectueux"
+
+#: GeoHealthCheck/templates/includes/probe_info.html:92
+msgid "Info"
+msgstr "Info"
+
+#~ msgid "Service registered"
+#~ msgstr "Service enregistré"
+
+#~ msgid "View Details"
+#~ msgstr "Voir les détails"
+
+#~ msgid "Optionally, enter payload as list of key=value lines."
+#~ msgstr ""
+#~ "Optionnellement, saisissez en complément une"
+#~ " liste de lignes clé=valeur."
+
+#~ msgid "You can enter multiple emails, separated with comma"
+#~ msgstr "Vous pouvez saisir plusieurs emails séparés par des virgules"
+
+#~ msgid "Test Frequency"
+#~ msgstr "Fréquence d'essai"
+
+#~ msgid "Invalid username"
+#~ msgstr "Nom d'utilisateur incorrect"
+
+#~ msgid "Password sent via email"
+#~ msgstr "Mot de passe envoyé par courriel"
+
+#~ msgid "Cannot send email. Contact admin: GHC_ADMIN_EMAIL"
+#~ msgstr ""
+
+#~ msgid "Cannot send email. Contact admin: "
+#~ msgstr ""
+
+#~ msgid "Update password failed!"
+#~ msgstr ""
+
+#~ msgid "Recover Password"
+#~ msgstr "Récupérer le mot de passe"
+
+#~ msgid "Recover password via email"
+#~ msgstr "Récupérer le mot de passe par courriel"
+
+#~ msgid "Subject"
+#~ msgstr "Sujet"
+
+#~ msgid "recover password"
+#~ msgstr "récupérer le mot de passe"
+
+#~ msgid "Response Time (seconds)"
+#~ msgstr "Temps de réponse (secondes)"
+
+#~ msgid "Show"
+#~ msgstr "Montrer"
+
+#~ msgid "seconds"
+#~ msgstr "secondes"
+

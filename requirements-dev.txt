@@ -1,4 +1,0 @@
-Paver
-flake8
-pylint
-Sphinx

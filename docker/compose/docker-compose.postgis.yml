@@ -1,0 +1,86 @@
+# GHC Docker setup with Postgres as backend DB.
+#
+# To run:
+# sudo docker compose -f docker-compose.postgis.yml up [-d]
+#
+
+services:
+  ghc_web:
+    image: geopython/geohealthcheck:latest
+
+    container_name: ghc_web
+
+    restart: unless-stopped
+
+    env_file:
+      - ghc.env
+      - ghc-postgis.env
+
+    links:
+      - postgis_ghc
+
+    depends_on:
+      - postgis_ghc
+
+    ports:
+      - 8083:80
+
+    # volumes:
+      # Optional Plugins, using Path on the host, relative to this Compose file
+      # To activate: 2 steps for runner and GHC webapp:
+      # - configure in ghc.env
+      # - mount these as docker volume on host
+      # See https://docs.docker.com/compose/compose-file/#volumes
+      # - ./../app/plugins:/plugins:ro
+
+  ghc_runner:
+    image: geopython/geohealthcheck:latest
+
+    container_name: ghc_runner
+
+    restart: unless-stopped
+
+    env_file:
+      - ghc.env
+      - ghc-postgis.env
+
+    links:
+      - postgis_ghc
+
+    depends_on:
+      - postgis_ghc
+
+    entrypoint:
+      - /app/docker/scripts/run-runner.sh
+
+    # volumes:
+      # Optional Plugins, using Path on the host, relative to this Compose file
+      # To activate 2 steps:
+      # - configure in ghc.env
+      # - mount these as docker volume on host
+      # See https://docs.docker.com/compose/compose-file/#volumes
+      # - ./../app/plugins:/plugins:ro
+
+  postgis_ghc:
+    image: postgis/postgis:14-3.5-alpine
+
+    container_name: postgis_ghc
+
+    restart: unless-stopped
+
+    env_file:
+      - ghc-postgis.env
+
+    volumes:
+      - ghc_pgdb:/var/lib/postgresql/data
+
+# If you ever need to expose PG ports on host externally
+#    ports:
+#      - 5432:5432
+
+    expose:
+      - 5432
+
+# docker-compose v2+ needs separate volumes section
+volumes:
+  ghc_pgdb:
